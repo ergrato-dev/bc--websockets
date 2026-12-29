@@ -18,6 +18,8 @@
 
 ---
 
+> 🚧 **Under construction: 1 of 12 weeks published.** Week 01 is available today; the rest are pending and their syllabus may change.
+
 ## 📋 Description
 
 An intensive **12-week (~3 months)** bootcamp focused on mastering the **WebSocket protocol** and real-time application development. Designed to take students from zero to **real-time application developer (Junior-Mid)**, with emphasis on the RFC 6455 protocol, security best practices, and real-world projects.

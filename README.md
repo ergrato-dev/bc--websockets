@@ -18,6 +18,8 @@
 
 ---
 
+> 🚧 **En construcción: 1 de 12 semanas publicadas.** Hoy está disponible la semana 01; el resto está pendiente y su temario puede cambiar.
+
 ## 📋 Descripción
 
 Bootcamp intensivo de **12 semanas (~3 meses)** enfocado en el dominio del **protocolo WebSocket** y el desarrollo de aplicaciones en tiempo real. Diseñado para llevar a estudiantes de cero a **desarrollador de aplicaciones en tiempo real (Junior-Mid)**, con énfasis en el protocolo RFC 6455, buenas prácticas de seguridad y proyectos del mundo real.
